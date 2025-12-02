@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+    
+}
+
+body{
+    background-color: aqua;
+}
+
+.dark-mode{
+    background-color: black;
+    color: white;
+}
+
+/* Navigation Bar */
+nav{
+    background-color: rgb(192, 62, 62);
+    padding: 15px;
+}
+nav a:hover{
+    color: #fa6c6c;
+}
+
+nav a{
+    color: black;
+    margin-right: 20px;
+    text-decoration: none;
+    font-weight: bold;
+
+
+}
+
+/* Hero Section */
+.hero{
+    padding: 40px;
+    text-align: center;
+    background-color: black;
+    color: black;
+    margin-top: 5px;
+    background-image: url(/assets/banner123.jpeg)
+}
+
+.hero h1{
+    margin-top: 13px;
+}
+
+/* footer */
+footer{
+    margin-top: 120rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+    text-align: center;
+    padding: 15px;
+    background-color: black;
+    color: white;
+}
+
+
+@media (max-width:799px) {
+    .section-p1{
+        padding: 40px 40px;
+    }
+    
+
+    #navbar {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        position: fixed;
+        top: 0;
+        right: -300px;
+        height: 100vh;
+        width: 100px;
+        background-color: #E3E6F3;
+        box-shadow: 0 40px 60px rgba(0, 0, 0, 0.1);
+        padding: 80px 0 0 10px;
+        transition: 0.3s;
+    }
+
+
+    #navbar.active{
+        right: 0px;
+    }
+
+    #navbar li {
+        margin-bottom: 25px;
+    }
+
+    #mobile{
+    display: flex;
+    align-items: center;
+  }
+
+  #mobile i{
+    color: #1a1a1a;
+    font-size: 24px;
+    padding-left: 20px;
+  }
+
+  #close{
+    display: initial;
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    color: #222;
+    font-size: 24px;
+ }
+}
+
+
+
+
+
